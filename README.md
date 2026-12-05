@@ -1,6 +1,8 @@
 # The Dealer Does the Counseling — Viral AI One-Line Jokes
 
 [![make.fun](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
+[![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/casg7322-ui/screen-time-joke-20261206/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/leaderboard)
+[![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/casg7322-ui/screen-time-joke-20261206/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
 > Every Sunday my phone sends a screen-time report — the only intervention where the dealer also gets to do the counseling.
 
