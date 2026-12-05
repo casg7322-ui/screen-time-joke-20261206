@@ -19,6 +19,10 @@ if (joke.trim() === "") {
 if (joke.includes("\n") || joke.includes("\r")) {
   throw new Error("entry.txt must be a single line");
 }
+// Punchline check: the twist must land at the end, not trail off.
+if (!joke.endsWith("counseling.")) {
+  throw new Error("joke must end on its punchline");
+}
 
 // Output goes to the kit-provided directory only — never the working
 // directory, which the grader mounts read-only.
